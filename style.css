@@ -1,0 +1,60 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto;
+  width: 500px;
+  text-align: center;
+  margin-top: 30px;
+
+  background-color: #feebf6;
+}
+main {
+  background-color: white;
+  padding: 13px 0px;
+}
+h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+p {
+  margin-bottom: 15px;
+}
+.facebook {
+  background-color: #3d74b6;
+  color: white;
+  border: none;
+  padding: 10px 70px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+form {
+  margin-top: 70px;
+  margin-bottom: 15px;
+  margin: auto;
+  width: 250px;
+}
+input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+}
+.name {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.Account {
+  background-color: #1b3c53;
+  color: white;
+  border: none;
+  padding: 10px 70px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  margin-bottom: 20px;
+}
+
